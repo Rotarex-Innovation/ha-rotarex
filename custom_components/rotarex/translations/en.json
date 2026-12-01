@@ -1,0 +1,41 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Account is already configured"
+        },
+        "error": {
+            "cannot_connect": "Failed to connect",
+            "invalid_auth": "Invalid authentication",
+            "unknown": "Unexpected error"
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "email": "Email",
+                    "password": "Password"
+                },
+                "data_description": {
+                    "email": "The email address for your DIMES SRG account.",
+                    "password": "The password for your DIMES SRG account."
+                },
+                "description": "Enter your {name} account credentials.",
+                "title": "{name} login"
+            }
+        }
+    },
+    "entity": {
+        "sensor": {
+            "level": {
+                "name": "Level"
+            }
+        }
+    },
+    "exceptions": {
+        "authentication_failed": {
+            "message": "Authentication failed. Please check your credentials and try again."
+        },
+        "update_failed": {
+            "message": "Error communicating with the Rotarex API."
+        }
+    }
+}
