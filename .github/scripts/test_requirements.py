@@ -13,7 +13,9 @@ import sys
 import homeassistant.components
 
 components = Path(homeassistant.components.__path__[0])
-manifest = json.loads(next(Path("custom_components").glob("*/manifest.json")).read_text())
+manifest = json.loads(
+    next(Path("custom_components").glob("*/manifest.json")).read_text()
+)
 
 requirements = set(manifest.get("requirements", []))
 todo, seen = [*manifest.get("dependencies", []), *sys.argv[1:]], set()
