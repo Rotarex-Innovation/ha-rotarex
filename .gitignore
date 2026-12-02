@@ -5,3 +5,4 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+requirements_compat.txt
