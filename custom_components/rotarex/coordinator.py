@@ -6,7 +6,7 @@ from typing import TYPE_CHECKING, override
 
 from homeassistant.const import CONF_EMAIL, CONF_PASSWORD
 from homeassistant.core import HomeAssistant
-from homeassistant.exceptions import ConfigEntryError
+from homeassistant.exceptions import ConfigEntryAuthFailed
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
 from rotarex_dimes_srg_api import (
@@ -57,7 +57,7 @@ class RotarexDataUpdateCoordinator(DataUpdateCoordinator[dict[str, RotarexTank]]
         try:
             await self.api.login()
         except InvalidAuth as err:
-            raise ConfigEntryError(
+            raise ConfigEntryAuthFailed(
                 translation_domain=DOMAIN,
                 translation_key="authentication_failed",
             ) from err
@@ -72,6 +72,13 @@ class RotarexDataUpdateCoordinator(DataUpdateCoordinator[dict[str, RotarexTank]]
         """Fetch data from API endpoint."""
         try:
             tanks = await self.api.fetch_tanks()
+        # The library logs in again when the token expires, so this means the
+        # password changed
+        except InvalidAuth as err:
+            raise ConfigEntryAuthFailed(
+                translation_domain=DOMAIN,
+                translation_key="authentication_failed",
+            ) from err
         except RotarexError as err:
             raise UpdateFailed(
                 translation_domain=DOMAIN,

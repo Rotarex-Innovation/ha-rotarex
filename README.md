@@ -33,6 +33,10 @@ Go to **Settings** > **Devices & services**, select **Add integration**, and sea
 | Email | The email address you use to sign in to the ROTAREX DIMES app. |
 | Password | The password you use to sign in to the ROTAREX DIMES app. |
 
+## Changing your password
+
+If you change your password in the ROTAREX DIMES app, Home Assistant asks you to log in again with a notification, and the sensors are unavailable until you do. To update the credentials yourself, go to **Settings** > **Devices & services** > **Rotarex DIMES SRG**, open the three dots menu and select **Reconfigure**.
+
 ## Entities
 
 The integration creates a device for each tank in your Rotarex account, with the following sensors:
@@ -76,7 +80,7 @@ The Rotarex cloud does not accept the email address or password you entered.
 
 1. Check your email address and password.
 2. Sign in to the ROTAREX DIMES app with the same email address and password to make sure they work.
-3. If you changed your password after setting up the integration, remove the integration and add it again with your new password.
+3. If you changed your password after setting up the integration, Home Assistant shows a notification asking you to log in again: select it and enter your new password. You can also update the email or password at any time from **Settings** > **Devices & services** > **Rotarex DIMES SRG** > the three dots menu > **Reconfigure**.
 
 ### "Failed to connect"
 

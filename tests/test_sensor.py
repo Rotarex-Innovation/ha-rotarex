@@ -4,6 +4,7 @@ from datetime import datetime
 from unittest.mock import AsyncMock
 
 from freezegun.api import FrozenDateTimeFactory
+from homeassistant.config_entries import SOURCE_REAUTH
 from homeassistant.const import STATE_UNAVAILABLE
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers import device_registry as dr, entity_registry as er
@@ -21,6 +22,7 @@ from rotarex_dimes_srg_api import (
 )
 from syrupy.assertion import SnapshotAssertion
 
+from custom_components.rotarex.const import DOMAIN
 from custom_components.rotarex.coordinator import SCAN_INTERVAL
 
 from . import setup_integration
@@ -106,20 +108,18 @@ async def test_tank_without_sync_data(
     assert state.state == STATE_UNAVAILABLE
 
 
-@pytest.mark.parametrize("exception", [InvalidAuth, RotarexConnectionError])
 async def test_update_error_and_recovery(
     hass: HomeAssistant,
     mock_config_entry: MockConfigEntry,
     mock_rotarex_api: AsyncMock,
     freezer: FrozenDateTimeFactory,
-    exception: type[Exception],
 ) -> None:
-    """Test sensors become unavailable on update errors and recover."""
+    """Test sensors become unavailable on connection errors and recover."""
     await setup_integration(hass, mock_config_entry)
     assert (state := hass.states.get("sensor.tank_1_level"))
     assert state.state == "70.0"
 
-    mock_rotarex_api.fetch_tanks.side_effect = exception
+    mock_rotarex_api.fetch_tanks.side_effect = RotarexConnectionError
     await _refresh(hass, freezer)
 
     assert (state := hass.states.get("sensor.tank_1_level"))
@@ -130,6 +130,25 @@ async def test_update_error_and_recovery(
 
     assert (state := hass.states.get("sensor.tank_1_level"))
     assert state.state == "70.0"
+
+
+async def test_password_changed_starts_reauth(
+    hass: HomeAssistant,
+    mock_config_entry: MockConfigEntry,
+    mock_rotarex_api: AsyncMock,
+    freezer: FrozenDateTimeFactory,
+) -> None:
+    """Test a password changed in the app asks the user to log in again."""
+    await setup_integration(hass, mock_config_entry)
+    assert not hass.config_entries.flow.async_progress_by_handler(DOMAIN)
+
+    mock_rotarex_api.fetch_tanks.side_effect = InvalidAuth
+    await _refresh(hass, freezer)
+
+    assert (state := hass.states.get("sensor.tank_1_level"))
+    assert state.state == STATE_UNAVAILABLE
+    flows = hass.config_entries.flow.async_progress_by_handler(DOMAIN)
+    assert [flow["context"]["source"] for flow in flows] == [SOURCE_REAUTH]
 
 
 async def test_tank_removed(

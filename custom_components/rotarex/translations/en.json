@@ -1,7 +1,10 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Account is already configured"
+            "already_configured": "Account is already configured",
+            "reauth_successful": "Re-authentication was successful",
+            "reconfigure_successful": "Re-configuration was successful",
+            "wrong_account": "This is a different Rotarex account. To follow it as well, add the integration again instead."
         },
         "error": {
             "cannot_connect": "Failed to connect",
@@ -20,6 +23,28 @@
                 },
                 "description": "Enter your {name} account credentials.",
                 "title": "{name} login"
+            },
+            "reauth_confirm": {
+                "data": {
+                    "password": "Password"
+                },
+                "data_description": {
+                    "password": "The current password of your ROTAREX DIMES app account."
+                },
+                "description": "The Rotarex cloud no longer accepts the password for {email}. Enter the password you use in the ROTAREX DIMES app.",
+                "title": "{name} login"
+            },
+            "reconfigure": {
+                "data": {
+                    "email": "Email",
+                    "password": "Password"
+                },
+                "data_description": {
+                    "email": "The email address for your DIMES SRG account.",
+                    "password": "The password for your DIMES SRG account."
+                },
+                "description": "Update the credentials of your {name} account.",
+                "title": "Reconfigure {name}"
             }
         }
     },
@@ -32,7 +57,7 @@
     },
     "exceptions": {
         "authentication_failed": {
-            "message": "Authentication failed. Please check your credentials and try again."
+            "message": "The Rotarex cloud rejected the credentials. Log in again to continue."
         },
         "update_failed": {
             "message": "Error communicating with the Rotarex API."
