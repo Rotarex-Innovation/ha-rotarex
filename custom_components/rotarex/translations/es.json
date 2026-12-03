@@ -1,0 +1,66 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "La cuenta ya está configurada",
+            "reauth_successful": "La nueva autenticación se realizó correctamente",
+            "reconfigure_successful": "La reconfiguración se realizó correctamente",
+            "wrong_account": "Es otra cuenta de Rotarex. Para seguirla también, añade la integración de nuevo."
+        },
+        "error": {
+            "cannot_connect": "No se pudo conectar",
+            "invalid_auth": "Correo electrónico o contraseña inválidos",
+            "unknown": "Error inesperado"
+        },
+        "step": {
+            "reauth_confirm": {
+                "data": {
+                    "password": "Contraseña"
+                },
+                "data_description": {
+                    "password": "La contraseña que usas en la aplicación ROTAREX DIMES."
+                },
+                "description": "La nube de Rotarex ya no acepta la contraseña de {email}. Introduce la contraseña que usas en la aplicación ROTAREX DIMES.",
+                "title": "Inicio de sesión en {name}"
+            },
+            "reconfigure": {
+                "data": {
+                    "email": "Dirección de correo electrónico",
+                    "password": "Contraseña"
+                },
+                "data_description": {
+                    "email": "La dirección de correo electrónico que usas en la aplicación ROTAREX DIMES.",
+                    "password": "La contraseña que usas en la aplicación ROTAREX DIMES."
+                },
+                "description": "Actualiza los datos de acceso de tu cuenta de {name}.",
+                "title": "Reconfigurar {name}"
+            },
+            "user": {
+                "data": {
+                    "email": "Dirección de correo electrónico",
+                    "password": "Contraseña"
+                },
+                "data_description": {
+                    "email": "La dirección de correo electrónico que usas en la aplicación ROTAREX DIMES.",
+                    "password": "La contraseña que usas en la aplicación ROTAREX DIMES."
+                },
+                "description": "Introduce los datos de acceso de tu cuenta de {name}, los mismos que en la aplicación ROTAREX DIMES.",
+                "title": "Inicio de sesión en {name}"
+            }
+        }
+    },
+    "entity": {
+        "sensor": {
+            "level": {
+                "name": "Nivel"
+            }
+        }
+    },
+    "exceptions": {
+        "authentication_failed": {
+            "message": "La nube de Rotarex rechazó los datos de acceso. Vuelve a iniciar sesión para continuar."
+        },
+        "update_failed": {
+            "message": "Error de comunicación con la nube de Rotarex."
+        }
+    }
+}

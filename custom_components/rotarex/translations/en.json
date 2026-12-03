@@ -8,43 +8,43 @@
         },
         "error": {
             "cannot_connect": "Failed to connect",
-            "invalid_auth": "Invalid authentication",
+            "invalid_auth": "Invalid email or password",
             "unknown": "Unexpected error"
         },
         "step": {
-            "user": {
-                "data": {
-                    "email": "Email",
-                    "password": "Password"
-                },
-                "data_description": {
-                    "email": "The email address for your DIMES SRG account.",
-                    "password": "The password for your DIMES SRG account."
-                },
-                "description": "Enter your {name} account credentials.",
-                "title": "{name} login"
-            },
             "reauth_confirm": {
                 "data": {
                     "password": "Password"
                 },
                 "data_description": {
-                    "password": "The current password of your ROTAREX DIMES app account."
+                    "password": "The password you use in the ROTAREX DIMES app."
                 },
                 "description": "The Rotarex cloud no longer accepts the password for {email}. Enter the password you use in the ROTAREX DIMES app.",
                 "title": "{name} login"
             },
             "reconfigure": {
                 "data": {
-                    "email": "Email",
+                    "email": "Email Address",
                     "password": "Password"
                 },
                 "data_description": {
-                    "email": "The email address for your DIMES SRG account.",
-                    "password": "The password for your DIMES SRG account."
+                    "email": "The email address you use in the ROTAREX DIMES app.",
+                    "password": "The password you use in the ROTAREX DIMES app."
                 },
-                "description": "Update the credentials of your {name} account.",
+                "description": "Update the login of your {name} account.",
                 "title": "Reconfigure {name}"
+            },
+            "user": {
+                "data": {
+                    "email": "Email Address",
+                    "password": "Password"
+                },
+                "data_description": {
+                    "email": "The email address you use in the ROTAREX DIMES app.",
+                    "password": "The password you use in the ROTAREX DIMES app."
+                },
+                "description": "Enter the login of your {name} account, the same as in the ROTAREX DIMES app.",
+                "title": "{name} login"
             }
         }
     },
@@ -60,7 +60,7 @@
             "message": "The Rotarex cloud rejected the credentials. Log in again to continue."
         },
         "update_failed": {
-            "message": "Error communicating with the Rotarex API."
+            "message": "Error communicating with the Rotarex cloud."
         }
     }
 }

@@ -1,0 +1,66 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Účet je už nakonfigurovaný",
+            "reauth_successful": "Opätovné prihlásenie bolo úspešné",
+            "reconfigure_successful": "Zmena konfigurácie bola úspešná",
+            "wrong_account": "Toto je iný účet Rotarex. Ak ho chcete sledovať tiež, radšej pridajte integráciu ešte raz."
+        },
+        "error": {
+            "cannot_connect": "Nepodarilo sa pripojiť",
+            "invalid_auth": "Neplatný e-mail alebo heslo",
+            "unknown": "Neočakávaná chyba"
+        },
+        "step": {
+            "reauth_confirm": {
+                "data": {
+                    "password": "Heslo"
+                },
+                "data_description": {
+                    "password": "Heslo, ktoré používate v aplikácii ROTAREX DIMES."
+                },
+                "description": "Cloud Rotarex už neprijíma heslo pre {email}. Zadajte heslo, ktoré používate v aplikácii ROTAREX DIMES.",
+                "title": "Prihlásenie do {name}"
+            },
+            "reconfigure": {
+                "data": {
+                    "email": "E-mailová adresa",
+                    "password": "Heslo"
+                },
+                "data_description": {
+                    "email": "E-mailová adresa, ktorú používate v aplikácii ROTAREX DIMES.",
+                    "password": "Heslo, ktoré používate v aplikácii ROTAREX DIMES."
+                },
+                "description": "Aktualizujte prihlasovacie údaje k účtu {name}.",
+                "title": "Zmeniť konfiguráciu {name}"
+            },
+            "user": {
+                "data": {
+                    "email": "E-mailová adresa",
+                    "password": "Heslo"
+                },
+                "data_description": {
+                    "email": "E-mailová adresa, ktorú používate v aplikácii ROTAREX DIMES.",
+                    "password": "Heslo, ktoré používate v aplikácii ROTAREX DIMES."
+                },
+                "description": "Zadajte prihlasovacie údaje k účtu {name}, rovnaké ako v aplikácii ROTAREX DIMES.",
+                "title": "Prihlásenie do {name}"
+            }
+        }
+    },
+    "entity": {
+        "sensor": {
+            "level": {
+                "name": "Hladina"
+            }
+        }
+    },
+    "exceptions": {
+        "authentication_failed": {
+            "message": "Cloud Rotarex odmietol prihlasovacie údaje. Ak chcete pokračovať, prihláste sa znova."
+        },
+        "update_failed": {
+            "message": "Chyba pri komunikácii s cloudom Rotarex."
+        }
+    }
+}

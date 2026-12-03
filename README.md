@@ -8,7 +8,7 @@ If your sensors are within Bluetooth range of Home Assistant, you can also read 
 
 ## Installation
 
-Home Assistant 2026.11 or later is required.
+Home Assistant 2026.11 or later is required. The integration is available in English, French, German, Spanish, Russian and Slovak, like the ROTAREX DIMES app, and follows the language of your Home Assistant user.
 
 [![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Rotarex-Innovation&repository=ha-rotarex&category=integration)
 

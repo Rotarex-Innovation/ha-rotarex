@@ -1,0 +1,66 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Учётная запись уже настроена",
+            "reauth_successful": "Повторный вход выполнен успешно",
+            "reconfigure_successful": "Перенастройка выполнена успешно",
+            "wrong_account": "Это другая учётная запись Rotarex. Чтобы отслеживать и её, добавьте интеграцию ещё раз."
+        },
+        "error": {
+            "cannot_connect": "Не удалось подключиться",
+            "invalid_auth": "Неверный email или пароль",
+            "unknown": "Непредвиденная ошибка"
+        },
+        "step": {
+            "reauth_confirm": {
+                "data": {
+                    "password": "Пароль"
+                },
+                "data_description": {
+                    "password": "Пароль, который вы используете в приложении ROTAREX DIMES."
+                },
+                "description": "Облако Rotarex больше не принимает пароль для {email}. Введите пароль, который вы используете в приложении ROTAREX DIMES.",
+                "title": "Вход в {name}"
+            },
+            "reconfigure": {
+                "data": {
+                    "email": "Адрес электронной почты",
+                    "password": "Пароль"
+                },
+                "data_description": {
+                    "email": "Адрес электронной почты, который вы используете в приложении ROTAREX DIMES.",
+                    "password": "Пароль, который вы используете в приложении ROTAREX DIMES."
+                },
+                "description": "Обновите данные для входа в учётную запись {name}.",
+                "title": "Перенастройка {name}"
+            },
+            "user": {
+                "data": {
+                    "email": "Адрес электронной почты",
+                    "password": "Пароль"
+                },
+                "data_description": {
+                    "email": "Адрес электронной почты, который вы используете в приложении ROTAREX DIMES.",
+                    "password": "Пароль, который вы используете в приложении ROTAREX DIMES."
+                },
+                "description": "Введите данные для входа в учётную запись {name}, те же, что и в приложении ROTAREX DIMES.",
+                "title": "Вход в {name}"
+            }
+        }
+    },
+    "entity": {
+        "sensor": {
+            "level": {
+                "name": "Уровень"
+            }
+        }
+    },
+    "exceptions": {
+        "authentication_failed": {
+            "message": "Облако Rotarex отклонило данные для входа. Войдите снова, чтобы продолжить."
+        },
+        "update_failed": {
+            "message": "Ошибка связи с облаком Rotarex."
+        }
+    }
+}

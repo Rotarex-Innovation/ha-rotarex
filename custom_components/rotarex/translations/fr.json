@@ -1,0 +1,66 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Le compte est déjà configuré",
+            "reauth_successful": "La reconnexion a réussi",
+            "reconfigure_successful": "La reconfiguration a réussi",
+            "wrong_account": "Il s'agit d'un autre compte Rotarex. Pour le suivre aussi, ajoutez plutôt l'intégration une nouvelle fois."
+        },
+        "error": {
+            "cannot_connect": "Échec de la connexion",
+            "invalid_auth": "E-mail ou mot de passe invalide",
+            "unknown": "Erreur inattendue"
+        },
+        "step": {
+            "reauth_confirm": {
+                "data": {
+                    "password": "Mot de passe"
+                },
+                "data_description": {
+                    "password": "Le mot de passe que vous utilisez dans l'application ROTAREX DIMES."
+                },
+                "description": "Le cloud Rotarex n'accepte plus le mot de passe de {email}. Saisissez le mot de passe que vous utilisez dans l'application ROTAREX DIMES.",
+                "title": "Connexion à {name}"
+            },
+            "reconfigure": {
+                "data": {
+                    "email": "Adresse e-mail",
+                    "password": "Mot de passe"
+                },
+                "data_description": {
+                    "email": "L'adresse e-mail que vous utilisez dans l'application ROTAREX DIMES.",
+                    "password": "Le mot de passe que vous utilisez dans l'application ROTAREX DIMES."
+                },
+                "description": "Mettez à jour les identifiants de votre compte {name}.",
+                "title": "Reconfigurer {name}"
+            },
+            "user": {
+                "data": {
+                    "email": "Adresse e-mail",
+                    "password": "Mot de passe"
+                },
+                "data_description": {
+                    "email": "L'adresse e-mail que vous utilisez dans l'application ROTAREX DIMES.",
+                    "password": "Le mot de passe que vous utilisez dans l'application ROTAREX DIMES."
+                },
+                "description": "Saisissez les identifiants de votre compte {name}, les mêmes que dans l'application ROTAREX DIMES.",
+                "title": "Connexion à {name}"
+            }
+        }
+    },
+    "entity": {
+        "sensor": {
+            "level": {
+                "name": "Niveau"
+            }
+        }
+    },
+    "exceptions": {
+        "authentication_failed": {
+            "message": "Le cloud Rotarex a refusé les identifiants. Reconnectez-vous pour continuer."
+        },
+        "update_failed": {
+            "message": "Erreur de communication avec le cloud Rotarex."
+        }
+    }
+}

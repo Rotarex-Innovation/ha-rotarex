@@ -1,0 +1,66 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Konto ist bereits konfiguriert",
+            "reauth_successful": "Die erneute Anmeldung war erfolgreich",
+            "reconfigure_successful": "Die Neukonfiguration war erfolgreich",
+            "wrong_account": "Das ist ein anderes Rotarex-Konto. Um es ebenfalls zu verfolgen, füge die Integration stattdessen noch einmal hinzu."
+        },
+        "error": {
+            "cannot_connect": "Verbindung fehlgeschlagen",
+            "invalid_auth": "Ungültige E-Mail oder Passwort",
+            "unknown": "Unerwarteter Fehler"
+        },
+        "step": {
+            "reauth_confirm": {
+                "data": {
+                    "password": "Passwort"
+                },
+                "data_description": {
+                    "password": "Das Passwort, das du in der ROTAREX DIMES App verwendest."
+                },
+                "description": "Die Rotarex-Cloud akzeptiert das Passwort für {email} nicht mehr. Gib das Passwort ein, das du in der ROTAREX DIMES App verwendest.",
+                "title": "Anmeldung bei {name}"
+            },
+            "reconfigure": {
+                "data": {
+                    "email": "E-Mail-Adresse",
+                    "password": "Passwort"
+                },
+                "data_description": {
+                    "email": "Die E-Mail-Adresse, die du in der ROTAREX DIMES App verwendest.",
+                    "password": "Das Passwort, das du in der ROTAREX DIMES App verwendest."
+                },
+                "description": "Aktualisiere die Anmeldedaten deines {name}-Kontos.",
+                "title": "{name} neu konfigurieren"
+            },
+            "user": {
+                "data": {
+                    "email": "E-Mail-Adresse",
+                    "password": "Passwort"
+                },
+                "data_description": {
+                    "email": "Die E-Mail-Adresse, die du in der ROTAREX DIMES App verwendest.",
+                    "password": "Das Passwort, das du in der ROTAREX DIMES App verwendest."
+                },
+                "description": "Gib die Anmeldedaten deines {name}-Kontos ein, dieselben wie in der ROTAREX DIMES App.",
+                "title": "Anmeldung bei {name}"
+            }
+        }
+    },
+    "entity": {
+        "sensor": {
+            "level": {
+                "name": "Füllstand"
+            }
+        }
+    },
+    "exceptions": {
+        "authentication_failed": {
+            "message": "Die Rotarex-Cloud hat die Anmeldedaten abgelehnt. Melde dich erneut an, um fortzufahren."
+        },
+        "update_failed": {
+            "message": "Fehler bei der Kommunikation mit der Rotarex-Cloud."
+        }
+    }
+}
