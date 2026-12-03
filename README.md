@@ -98,6 +98,14 @@ Home Assistant only shows the tanks of the Rotarex account used to set up the in
 2. Make sure you use the same Rotarex account in the app and in the integration.
 3. Go to **Settings** > **Devices & services**, select **Rotarex DIMES SRG**, and reload the integration.
 
+## Reporting a problem
+
+1. Go to **Settings** > **Devices & services** > **Rotarex DIMES SRG**.
+2. Open the three dots menu and select **Download diagnostics**.
+3. Open an issue at https://github.com/Rotarex-Innovation/ha-rotarex/issues and attach the file.
+
+The diagnostics file never contains your password or email address.
+
 ## Removal
 
 1. Go to **Settings** > **Devices & services**, select **Rotarex DIMES SRG**, and delete it.
